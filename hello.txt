@@ -1,3 +1,4 @@
 Hello Git!
 I am learning Git commands.
 This is my feature branch.
+Changes made by collaborator.
